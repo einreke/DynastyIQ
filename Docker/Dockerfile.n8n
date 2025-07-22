@@ -1,0 +1,24 @@
+# DynastyIQ - Comprehensive Fantasy Football Analytics Platform
+# N8N Workflows Service Container
+# Version: 1.0.0
+
+FROM n8nio/n8n:latest
+
+# Metadata
+LABEL maintainer="DynastyIQ Team"
+LABEL description="DynastyIQ Workflows - N8N automation and data processing workflows"
+LABEL version="1.0.0"
+
+# Install additional tools for DynastyIQ workflows as root
+USER root
+RUN apk add --no-cache curl jq
+
+# Switch back to n8n user for security
+USER node
+
+# Set environment variables for DynastyIQ integration
+ENV DYNASTY_IQ_SERVICE=workflows
+ENV DYNASTY_IQ_VERSION=1.0.0
+
+# Expose workflow port
+EXPOSE 5678 

@@ -1,0 +1,13 @@
+Collecting nfl_data_py==0.3.3
+  Using cached nfl_data_py-0.3.3-py3-none-any.whl.metadata (12 kB)
+Collecting Flask
+  Using cached flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+Requirement already satisfied: requests in c:\users\erik\appdata\local\programs\python\python312\lib\site-packages (2.32.3)
+Requirement already satisfied: python-dotenv in c:\users\erik\appdata\local\programs\python\python312\lib\site-packages (1.1.0)
+Collecting numpy<2.0,>=1.0 (from nfl_data_py==0.3.3)
+  Using cached numpy-1.26.4-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Collecting pandas<2.0,>=1.0 (from nfl_data_py==0.3.3)
+  Using cached pandas-1.5.3.tar.gz (5.2 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
